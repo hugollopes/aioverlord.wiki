@@ -10,9 +10,16 @@ decisions:
 ** pymongo
 * use mongo db
 
+
 Mongo DB
 net start MongoDB
 
+
+frontend server ide:
+Atom
+run atom with:
+npm run dev
+from aioverlord project directory
 
 
 
