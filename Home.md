@@ -11,9 +11,13 @@ decisions:
 * use mongo db
 
 
-Mongo DB
+Mongo DB:
+
 net start MongoDB
 
+selenium sever start:
+
+xvfb-run java -Dwebdriver.chrome.driver=/usr/local/bin/chromedriver -jar /usr/local/bin/selenium-server-standalone.jar
 
 frontend server ide:
 Atom
