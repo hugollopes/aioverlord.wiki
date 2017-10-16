@@ -13,7 +13,7 @@ decisions:
 
 Mongo DB:
 
-net start MongoDB
+sudo service mongod start
 
 selenium sever start:
 
