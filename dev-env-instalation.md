@@ -8,8 +8,11 @@ pycharm done
 	pip install Flask-PyMongo
 mongodb done
 	 sudo service mongod restart
-MongoBooster done
+
+
+MongoBooster> in downloads.
 	./mongobooster*.AppImage
+
 copy database data
 	mongoexport --db local -c pictures --out c:\vmshare\pictures.json
 	sudo mongoimport --db local --collection pictures^C-file /mnt/vmshare/pictures.json
