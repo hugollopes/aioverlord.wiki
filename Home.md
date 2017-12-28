@@ -1,6 +1,6 @@
 Welcome to the AppProject wiki!
 
-decisions:
+# decisions
 * do a mobile first webapp in android
 ** using project template test in android studio
 * use vue.js in the frontend
@@ -11,7 +11,7 @@ decisions:
 * use mongo db
 
 
-Mongo DB:
+# Mongo DB
 
 sudo service mongod start
 
