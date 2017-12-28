@@ -15,6 +15,7 @@ Mongo DB:
 
 sudo service mongod start
 
+
 selenium sever start:
 
 xvfb-run java -Dwebdriver.chrome.driver=/usr/local/bin/chromedriver -jar /usr/local/bin/selenium-server-standalone.jar
@@ -27,5 +28,11 @@ from aioverlord project directory
 
 
 [dev instalation page](https://github.com/hugollopes/AppProject/wiki/dev-env-instalation):
+
+# sites for inspiration
+* https://thenewstack.io/reinforcement-learning-ready-real-world/
+* https://github.com/openai
+* https://github.com/openai/gym
+* https://github.com/openai/universe
 
 
