@@ -15,6 +15,9 @@ Welcome to the AppProject wiki!
 
 sudo service mongod start
 
+# jenkins
+
+docker run -p 8080:3000 -p 50000:50000 jenkins/jenkins:lts
 
 selenium sever start:
 
