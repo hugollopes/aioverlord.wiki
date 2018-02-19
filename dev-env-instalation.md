@@ -1,10 +1,10 @@
 chromium done
 git done
 pycharm done
--pycharm git integration done
--python done
--flask done
--pymongo done
+* -pycharm git integration done
+* -python done
+* -flask done
+* -pymongo done
 	pip install Flask-PyMongo
 mongodb done
 	 sudo service mongod restart
@@ -31,6 +31,12 @@ webpack done
 	with vue/nodejs
 bootstrap done
 	npm i bootstrap-vue
+
+# gradle install
+
+https://gradle.org/install/
+
+# old
 
 selenium:
 see instalation here:
