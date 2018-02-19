@@ -36,6 +36,9 @@ bootstrap done
 
 https://gradle.org/install/
 
+
+export PATH=$PATH:/opt/gradle/gradle-4.5.1/bin
+
 # old
 
 selenium:
