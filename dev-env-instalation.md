@@ -39,6 +39,15 @@ https://gradle.org/install/
 
 export PATH=$PATH:/opt/gradle/gradle-4.5.1/bin
 
+#shell config
+
+you right klick in your terminal window, select Profiles > Default profile. You should be able to edit your terminal's default size there.
+
+To change the way new windowa appear, you should use ccsm.
+
+sudo apt-get install compizconfig-settings-manager
+Run ccsm, scroll down to the plugin called "place windows" or something, click it and you'll get access to the settings.
+
 # old
 
 selenium:
