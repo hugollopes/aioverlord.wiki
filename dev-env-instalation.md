@@ -39,7 +39,7 @@ https://gradle.org/install/
 
 export PATH=$PATH:/opt/gradle/gradle-4.5.1/bin
 
-#shell config
+# shell config
 
 you right klick in your terminal window, select Profiles > Default profile. You should be able to edit your terminal's default size there.
 
