@@ -39,3 +39,6 @@ from aioverlord project directory
 * https://github.com/openai/universe
 
 
+# Troubleshoot
+https://askubuntu.com/questions/850101/ubuntu-16-04-broken-kernel-packages-wont-let-me-install-or-remove-anything-with
+
