@@ -1,33 +1,27 @@
 Welcome to the AppProject wiki!
 
-# decisions
-* do a mobile first webapp in android
-** using project template test in android studio
-* use vue.js in the frontend
-** bootstrap
-** axios
-* use a python backend with flask framework
-** pymongo
-* use mongo db
+
+#react native
+* start the emulator in the host
+* then "adb kill-server"
+* in the guest "adb connect 10.0.2.2:5555"
+* run "export env REACT_NATIVE_PACKAGER_HOSTNAME=127.0.0.1" before react npm start
+ 
 
 
-# Mongo DB
 
-sudo service mongod start
+# tech stack
+* mongo db
+*flask
+* vue js
+* typescript
+*nightwatch
 
 # jenkins
 
 docker run -p 3000:8080 -p 50000:50000 jenkins/jenkins:lts
 
-selenium sever start:
 
-xvfb-run java -Dwebdriver.chrome.driver=/usr/local/bin/chromedriver -jar /usr/local/bin/selenium-server-standalone.jar
-
-frontend server ide:
-Atom
-run atom with:
-npm run dev
-from aioverlord project directory
 
 
 [dev instalation page](https://github.com/hugollopes/AppProject/wiki/dev-env-instalation):
