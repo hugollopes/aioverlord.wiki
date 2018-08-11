@@ -3,7 +3,7 @@ Welcome to the AppProject wiki!
 
 #react native
 * start the emulator in the host
-* then "adb kill-server"
+* then "adb kill-server"  (adb dir: C:\Users\TGDLOHU1\AppData\Local\Android\sdk\platform-tools)
 * in the guest "adb connect 10.0.2.2:5555"
 * run "export env REACT_NATIVE_PACKAGER_HOSTNAME=127.0.0.1" before react npm start
  
