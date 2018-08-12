@@ -5,7 +5,9 @@ Welcome to the AppProject wiki!
 * start the emulator in the host
 * then "adb kill-server"  (adb dir: C:\Users\TGDLOHU1\AppData\Local\Android\sdk\platform-tools)
 * in the guest "adb connect 10.0.2.2:5555"
-* run "export env REACT_NATIVE_PACKAGER_HOSTNAME=127.0.0.1" before react npm start
+* running on linux, follow these instructions:
+** https://stackoverflow.com/questions/44446523/unable-to-load-script-from-assets-index-android-bundle-on-windows/44476757#44476757
+**
  
 
 
