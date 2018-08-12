@@ -1,7 +1,7 @@
 Welcome to the AppProject wiki!
 
 
-#react native
+# react native
 * start the emulator in the host
 * then "adb kill-server"  (adb dir: C:\Users\TGDLOHU1\AppData\Local\Android\sdk\platform-tools)
 * in the guest "adb connect 10.0.2.2:5555"
