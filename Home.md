@@ -8,6 +8,11 @@ Welcome to the AppProject wiki!
 * running on linux, follow these instructions:
 ** https://stackoverflow.com/questions/44446523/unable-to-load-script-from-assets-index-android-bundle-on-windows/44476757#44476757
 **
+react native adb:
+* adb shell input keyevent 82    #for dev menu
+* reverse tcp:8080 tcp:8080
+
+
  
 
 
