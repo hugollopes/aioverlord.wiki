@@ -3,7 +3,9 @@
 git checkout -b hugo
 
 # check branch status and commit/adds
+
 git status
+
 #before commit do git pull
 
 git pull
@@ -17,11 +19,15 @@ Git add *
 git push --set-upstream origin hugo
 
 #on github, click on branch and create pull request from branch
+
 #on github accept pull request
+
 #on github delete branch
 
 #git comands to return to master and delete previous branch
+
 git checkout master
+
 git branch -d hugo
 
 
